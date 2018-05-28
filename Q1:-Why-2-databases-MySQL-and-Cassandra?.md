@@ -1,0 +1,2 @@
+While looking into the storage layer of the conceptual architect design, there are 2 Rational Databases : MySql and Cassandra. It is ok for each micro-service to have it own storage and scale based on its need in a cloud environment. However, if one service have to touching different databases in one feature of same system, would it be a chance that we should combine both databases into one to simply the access and potential joining of tables later?
+

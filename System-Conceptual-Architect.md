@@ -43,4 +43,4 @@ All the authentication is using "cloud platform" built-in user adminstration and
 ### Atlas
 This is a internal application for auditing the annotation result from the **worker**(s).
 
-*Please checkout system behaviros digrams to understand the dynamic aspect of the system and how it works*
+Next: [Understanding the dynamic aspect of the system and how it behaves](https://github.com/KietNhiTran/AnnotationPlatform/wiki/System-dynamic-behaviors)

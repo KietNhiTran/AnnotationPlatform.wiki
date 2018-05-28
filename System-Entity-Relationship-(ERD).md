@@ -1,2 +1,3 @@
-From the statical structures (conceptual architect) and dynamic structures (system behaviors), we can realize the entities participating in the system. Below is the list of entites and thier relationship. 
+From the statical structures (conceptual architect) and dynamic structures (system behaviors), we can realize the entities participating in the system. Below is the list of entites and thier relationship.
+
 [![Annotation Platform Value Range Structure - ERD Diagram](https://github.com/KietNhiTran/AnnotationPlatform/blob/master/Documentation/images/Annotation_ERD.jpg)](https://github.com/KietNhiTran/AnnotationPlatform/blob/master/Documentation/images/Annotation_ERD.jpg)

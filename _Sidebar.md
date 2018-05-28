@@ -7,3 +7,4 @@
   + [Maturity checking](https://github.com/KietNhiTran/AnnotationPlatform/wiki/Maturity-checking)
   + [Annotation auditing](https://github.com/KietNhiTran/AnnotationPlatform/wiki/Annotation-auditing)
 * [System Entities Relationship](https://github.com/KietNhiTran/AnnotationPlatform/wiki/System-Entity-Relationship-(ERD))
+* [Discussion room](https://github.com/KietNhiTran/AnnotationPlatform/wiki/Discussion-room)

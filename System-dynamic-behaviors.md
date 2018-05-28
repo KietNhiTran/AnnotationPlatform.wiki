@@ -5,3 +5,5 @@ Below diagrams expresses system behaviors (dynamic aspect of the system) over ti
 * [Data annotating]()
 * [Maturity checking]()
 * [Annotation auditing]()
+
+Next: [System entities and their relationship](https://github.com/KietNhiTran/AnnotationPlatform/wiki/System-Entity-Relationship-(ERD))

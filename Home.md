@@ -6,4 +6,4 @@ Welcome to the AnnotationPlatform wiki!
 
 The system shell be able to extend to collect different required data source to support solution requirement of data scientists. 
 
-Next: [Conceptual design](https://github.com/KietNhiTran/AnnotationPlatform/wiki/System-Conceptual-Architect)
+Next: [System Conceptual Architect](https://github.com/KietNhiTran/AnnotationPlatform/wiki/System-Conceptual-Architect)

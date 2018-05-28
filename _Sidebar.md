@@ -5,4 +5,4 @@
   + [Data preprocessing](https://github.com/KietNhiTran/AnnotationPlatform/wiki/Data-preprocessing)
   + [Data annotating](https://github.com/KietNhiTran/AnnotationPlatform/wiki/Data-annotating)
   + [Maturity checking](https://github.com/KietNhiTran/AnnotationPlatform/wiki/Maturity-checking)
-  + [Annotation auditing]()
+  + [Annotation auditing](https://github.com/KietNhiTran/AnnotationPlatform/wiki/Annotation-auditing)

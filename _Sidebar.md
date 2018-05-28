@@ -1,1 +1,1 @@
-* Home
+* Annotation Platform

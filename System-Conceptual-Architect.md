@@ -1,5 +1,5 @@
 
-![Annotation Platform Conceptual Architect - Block Diagram](https://github.com/KietNhiTran/AnnotationPlatform/blob/master/Documentation/images/Annotation_System.jpg)
+[![Annotation Platform Conceptual Architect - Block Diagram](https://github.com/KietNhiTran/AnnotationPlatform/blob/master/Documentation/images/Annotation_System.jpg)](https://github.com/KietNhiTran/AnnotationPlatform/blob/master/Documentation/images/Annotation_System.jpg)
 
 The system consists of front end components and serveral busines logic services (or components) which are in reality implemented as micro-services in cloud deployment model (Microsoft Asuze). Except the front end component, these services have it own functionality and storage.
 
